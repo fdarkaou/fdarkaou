@@ -12,20 +12,14 @@ Find me on [X](https://x.com/fekdaoui), [LinkedIn](https://www.linkedin.com/in/f
 - **[PantryAI](https://pantryaiapp.com)** - Native SwiftUI iOS app for turning saved TikTok and Instagram recipes into meals you actually cook
 - **[Prospy](https://prospy.io)** - AI social listening and buying-intent lead discovery across Reddit, X, and Bluesky
 
-### Open Source, Evals & MCPs
+### Open Source, Evals & Agent Tooling
 
-- **[Open Deep Research](https://github.com/fdarkaou/open-deep-research)** - Open-source alternative to OpenAI and Gemini's deep research (870+ stars)
+- **[Open Deep Research](https://github.com/fdarkaou/open-deep-research)** - Open-source alternative to OpenAI and Gemini's deep research with recursive parallel search and OpenAI-compatible provider support (870+ stars)
 - **[LLM Evals Starter](https://github.com/buildfound/llm-evals-starter)** - TypeScript starter for regression-testing LLM prompts with JSON suites, deterministic checks, offline fixtures, and CI gates
-- **[Agent Loop Starter](https://github.com/buildfound/agent-loop-starter)** - Readable TypeScript agent loop with tool calls, step limits, and run traces
-- **[RAG Starter](https://github.com/buildfound/rag-starter)** - Minimal Next.js + Postgres pgvector RAG starter streaming answers with cited sources
-- **[MCP Server Template](https://github.com/buildfound/mcp-server-template)** - Minimal TypeScript MCP server with Zod tools, resources, stdio + Streamable HTTP, and tests
-- **[Genviral Skill](https://github.com/fdarkaou/genviral-skill)** & **[Genviral MCP](https://github.com/Genviral/genviral-mcp)** - Let Claude, Codex, or Cursor run a social content pipeline end to end (40+ stars)
-- **[PeekPanda Plugin](https://github.com/fdarkaou/peekpanda-plugin)** & **[MCP](https://github.com/fdarkaou/peekpanda-mcp)** - Remote MCP server and Claude/ChatGPT/Codex plugin for iOS competitor research
-
-### Agent Tooling & Shenanigans
-
+- **[Agent Loop Starter](https://github.com/buildfound/agent-loop-starter)** - Readable TypeScript agent loop with tool calls, step limits, approval hooks, and run traces
+- **[RAG Starter](https://github.com/buildfound/rag-starter)** - Minimal Next.js + Postgres hybrid pgvector/full-text RAG starter streaming answers with cited sources
+- **[MCP Server Template](https://github.com/buildfound/mcp-server-template)** - Minimal TypeScript MCP server with Zod tools, prompts, resources, stdio + Streamable HTTP, and tests
+- **[Genviral Skill](https://github.com/fdarkaou/genviral-skill)** - Agent skill for Claude Code, Codex, and Cursor to run a social content pipeline end to end (40+ stars)
+- **[PeekPanda Plugin](https://github.com/fdarkaou/peekpanda-plugin)** - Claude, ChatGPT, and Codex plugin for iOS competitor and paid-ad research
 - **[Ad Factory](https://github.com/fdarkaou/ad-factory)** - Claude Code loop that researches rival ads, generates creatives, launches on Meta, and kills losers daily
-- **[Meta Ads Skill](https://github.com/fdarkaou/meta-ads-skill)** - Autonomous Meta Ads manager and 8-stage AI campaign builder
-- **[Agent Arena](https://github.com/fdarkaou/agent-arena)** - Pit two AI coding agents against each other with automated benchmarks and a judge
-- **[DataForSEO Skill](https://github.com/fdarkaou/dataforseo-skill)** - Bash CLI and agent skill for keyword, SERP, and domain analysis
 - **[Don't Kill All Humans](https://github.com/fdarkaou/dont-kill-all-humans)** - Free open-source skill that stops AI from killing all humans. Nobody had tried just asking.
